@@ -1,70 +1,36 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-    <title>Feedback Form</title>
+    <title>About Me</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        a {
+            color: green;
+        }
+    </style>
+
 </head>
 
 <body>
-    <h2>Feedback Form</h2>
 
-    <form>
-        <label>Full Name:</label><br>
-        <input type="text"
-               name="fullname"
-               placeholder="Enter your full name"
-               minlength="3"
-               required>
-        <br><br>
+    <h2>About Me</h2>
 
-        <label>Email Address:</label><br>
-        <input type="email"
-               name="email"
-               placeholder="Enter your email"
-               required>
-        <br><br>
+    <div class="box">
 
-        <label>Rating:</label><br>
-        <input type="radio" name="rating">
-        Very Satisfied<br>
+        <p class="intro">
+            I am a Computer Science student at King's College with an interest in
+            Artificial Intelligence, programming, and web development.
+        </p>
 
-        <input type="radio" name="rating">
-        Satisfied<br>
+    </div>
 
-        <input type="radio" name="rating">
-        Neutral<br>
-
-        <input type="radio" name="rating">
-        Unsatisfied<br><br>
-
-        <label>Interests:</label><br>
-        <input type="checkbox"> Web Development<br>
-        <input type="checkbox"> Mobile Development<br>
-        <input type="checkbox"> AI & Machine Learning<br><br>
-
-        <label>Country:</label><br>
-        <select required>
-            <option value="">Select Country</option>
-            <option>Nepal</option>
-            <option>India</option>
-            <option>Japan</option>
-        </select>
-        <br><br>
-
-        <label>Write your feedback here</label><br>
-
-        <textarea
-            rows="5"
-            cols="30"
-            maxlength="200"
-            placeholder="Write your feedback here"
-            required>
-        </textarea>
-
-        <br><br>
-
-        <input type="submit" value="Submit">
-
-    </form>
+    <a href="index.html">Home</a>
 
 </body>
+
 </html>
