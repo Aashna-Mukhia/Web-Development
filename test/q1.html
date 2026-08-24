@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API</title>
+</head>
+<body>
+    <h2>Comments</h2>
+    <p id="message">Loading...</p>
+    <ul id="commentList"></ul>
+    <script>
+        const message = document.getElementById("message");
+        const commentList = document.getElementById("commentList");
+
+        fetch("https://jsonplaceholder.typicode.com/comments")
+
+        .then(function(response){
+            if (!response.ok){
+                throw new Error("Error");
+            }
+            return response.json();
+        })
+
+        .then(function(data){
+            message.style.display = "none";
+
+            data.forEach(function(comment) {
+                let li = document.createElement("li");
+
+                li.innerHTML = "<b>Name </b>" + comment.name + "<br>" + "<b>Email </b>" + comment.email +  "<br>" + "<b>Comment </b>" + comment.body;
+
+                commentList.appendChild(li);
+                
+                li.style.marginBottom = "15px" ;
+            });
+        })
+
+        .catch(function(error){
+            message.innerText = "Failed to load data";
+        });
+    </script>
+
+</body>
+</html>
